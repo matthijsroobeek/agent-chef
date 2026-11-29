@@ -1,0 +1,7 @@
+node_modules/
+.env
+logs/
+# Runtime state and secrets. preferences.md and schedule.json are yours to version.
+data/picnic-auth.json
+data/state.json
+data/history.json

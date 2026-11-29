@@ -1,0 +1,25 @@
+{
+  "name": "agent-chef",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Family meal-planning agent: Picnic recipes, Discord chat, twice-weekly advice",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "picnic-login": "node src/login.ts",
+    "plan": "node src/plan-once.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "discord.js": "^14.28.1",
+    "picnic-api": "^5.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

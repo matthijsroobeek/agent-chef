@@ -1,0 +1,7 @@
+{
+  "timezone": "Europe/Amsterdam",
+  "advice": [
+    { "id": "friday", "day": "fri", "time": "19:30", "covers": ["sat", "sun", "mon", "tue"] },
+    { "id": "monday", "day": "mon", "time": "19:30", "covers": ["wed", "thu", "fri"] }
+  ]
+}
